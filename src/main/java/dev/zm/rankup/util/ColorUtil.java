@@ -39,7 +39,7 @@ public final class ColorUtil {
         StringBuilder legacyHexBuilder = new StringBuilder();
         while (legacyHexMatcher.find()) {
             String chunk = legacyHexMatcher.group(1).replace("&", "");
-            legacyHexMatcher.appendReplacement(legacyHexBuilder, "<color:#" + chunk + ">");
+            legacyHexMatcher.appendReplacement(legacyHexBuilder, "<reset><color:#" + chunk + ">");
         }
         legacyHexMatcher.appendTail(legacyHexBuilder);
         text = legacyHexBuilder.toString();
@@ -48,28 +48,28 @@ public final class ColorUtil {
         Matcher matcher = HEX_PATTERN.matcher(text);
         StringBuilder sb = new StringBuilder();
         while (matcher.find()) {
-            matcher.appendReplacement(sb, "<color:#" + matcher.group(1) + ">");
+            matcher.appendReplacement(sb, "<reset><color:#" + matcher.group(1) + ">");
         }
         matcher.appendTail(sb);
         text = sb.toString();
 
         // Convert standard legacy ampersand codes to MiniMessage tags
-        text = text.replace("&0", "<black>")
-                .replace("&1", "<dark_blue>")
-                .replace("&2", "<dark_green>")
-                .replace("&3", "<dark_aqua>")
-                .replace("&4", "<dark_red>")
-                .replace("&5", "<dark_purple>")
-                .replace("&6", "<gold>")
-                .replace("&7", "<gray>")
-                .replace("&8", "<dark_gray>")
-                .replace("&9", "<blue>")
-                .replace("&a", "<green>")
-                .replace("&b", "<aqua>")
-                .replace("&c", "<red>")
-                .replace("&d", "<light_purple>")
-                .replace("&e", "<yellow>")
-                .replace("&f", "<white>")
+        text = text.replace("&0", "<reset><black>")
+                .replace("&1", "<reset><dark_blue>")
+                .replace("&2", "<reset><dark_green>")
+                .replace("&3", "<reset><dark_aqua>")
+                .replace("&4", "<reset><dark_red>")
+                .replace("&5", "<reset><dark_purple>")
+                .replace("&6", "<reset><gold>")
+                .replace("&7", "<reset><gray>")
+                .replace("&8", "<reset><dark_gray>")
+                .replace("&9", "<reset><blue>")
+                .replace("&a", "<reset><green>")
+                .replace("&b", "<reset><aqua>")
+                .replace("&c", "<reset><red>")
+                .replace("&d", "<reset><light_purple>")
+                .replace("&e", "<reset><yellow>")
+                .replace("&f", "<reset><white>")
                 .replace("&k", "<obfuscated>")
                 .replace("&l", "<bold>")
                 .replace("&m", "<strikethrough>")

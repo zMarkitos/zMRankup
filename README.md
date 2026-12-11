@@ -19,7 +19,7 @@ An advanced, highly customizable rank-up plugin for Minecraft servers (Paper 1.1
 - **Rewards**: Execute commands and display custom text in the menu when a player ranks up.
 - **Auto-Rankup**: Optional background task that automatically ranks up players when they meet the requirements.
 - **Multi-Language Support**: Built-in support for multiple languages (EN, ES), fully customizable.
-- **MiniMessage & Legacy Colors**: Full support for Hex colors, MiniMessage (`<red>`, `<bold>`, `<#FFFFFF>`), and legacy formatting (`&c`, `&#FFFFFF`).
+- **MiniMessage & Legacy Colors**: Full support for Hex colors, MiniMessage (`<red>`, `<bold>`, `<#FFFFFF>`), and legacy formatting (`&c`, `&#FFFFFF`). Legacy color codes reset formatting, as in Minecraft chat.
 - **PlaceholderAPI Integration**: Exposes internal rank data as placeholders and evaluates external placeholders in menus and requirements.
 - **Update Checker**: Notifies admins asynchronously on join when a new version is available on Spigot or Modrinth.
 - **Dynamic Commands**: Open rank menus with fully customizable aliases and commands (e.g., `/ranks`, `/rankup`, `/playtime`).
@@ -36,7 +36,8 @@ An advanced, highly customizable rank-up plugin for Minecraft servers (Paper 1.1
 ## Requirements
 
 - **Java 17+**
-- **Paper 1.19+** (or forks, including **Folia**) — compatible with 1.19, 1.20, 1.21 and Paper 26.x
+- **Paper 1.19+** (or forks, including **Folia**) — compatible with 1.19, 1.20, 1.21 and Paper 26.4
+- **Java 25** is required by Minecraft 26.4 servers; the plugin itself retains Java 17 bytecode compatibility.
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) (Optional, needed for economy requirements)
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional, highly recommended)
 
